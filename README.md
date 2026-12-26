@@ -70,7 +70,7 @@ voxidria/
 │   │   │   ├── scaler.joblib           # StandardScaler for feature normalization
 │   │   │   └── feature_names.joblib    # Feature names in correct order
 │   │   ├── data/
-│   │   │   ├── parkinsons.csv          # UCI Parkinson's dataset (196 samples)
+│   │   │   ├── parkinsons.csv          # UCI Parkinson's dataset (195 recordings)
 │   │   │   └── *.wav                   # Example audio files for testing
 │   │   ├── audioParser.py              # Librosa-based feature extraction
 │   │   ├── parsel_parser.py            # Praat/Parselmouth-based feature extraction
