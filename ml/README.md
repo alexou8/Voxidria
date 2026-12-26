@@ -68,7 +68,7 @@ python test_pd_speech.py
 |---|---|
 | Architecture | 3-layer feedforward neural network |
 | Layers | Input(22) → Dense(64, ReLU) → Dense(32, ReLU) → Dense(1, Sigmoid) |
-| Training dataset | UCI Parkinson's Dataset (196 voice samples) |
+| Training dataset | UCI Parkinson's Dataset (195 voice recordings) |
 | Output | Sigmoid probability – 0 = healthy, 1 = Parkinson's |
 
 ---
